@@ -1,0 +1,40 @@
+"""
+A simple example Python module that follows Codacy/PEP8 quality guidelines.
+"""
+
+from typing import List
+
+
+def average(values: List[float]) -> float:
+    """
+    Calculate the average of a list of numbers.
+
+    Parameters
+    ----------
+    values : List[float]
+        A list of numeric values.
+
+    Returns
+    -------
+    float
+        The average of the numbers.
+
+    Raises
+    ------
+    ValueError
+        If the list is empty.
+    """
+    if not values:
+        raise ValueError("Values list cannot be empty.")
+
+    return sum(values) / len(values)
+
+
+def main() -> None:
+    """Run a simple demonstration."""
+    numbers = [10, 20, 30]
+    print(f"Average: {average(numbers)}")
+
+
+if __name__ == "__main__":
+    main()
